@@ -9,7 +9,7 @@ export default function Footer() {
           <a href="/myblog/rss.xml" className="hover:text-accent transition-colors" aria-label="RSS Feed">
             <Rss size={16} />
           </a>
-          <a href="https://github.com/jinhu98216" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors" aria-label="GitHub">
+          <a href="https://github.com/jinhu98216/myblog" target="_blank" rel="noopener noreferrer" className="hover:text-accent transition-colors" aria-label="GitHub">
             <Github size={16} />
           </a>
         </div>

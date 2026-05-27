@@ -4,6 +4,7 @@ import { usePosts } from "@/hooks/usePosts"
 import { PostList, TagList, Pagination } from "@/components/blog"
 import Container from "@/components/ui/Container"
 import Skeleton from "@/components/ui/Skeleton"
+import VisitCounter from "@/components/ui/VisitCounter"
 import SEO from "@/components/seo/SEO"
 import JsonLd from "@/components/seo/JsonLd"
 import type { Category } from "@/types/post"
@@ -32,9 +33,10 @@ export default function HomePage() {
       {/* Hero section */}
       <section className="py-12 sm:py-16 text-center">
         <h1 className="text-3xl sm:text-4xl font-bold mb-3">Welcome to MyBlog</h1>
-        <p className="text-foreground-secondary text-lg max-w-xl mx-auto">
+        <p className="text-foreground-secondary text-lg max-w-xl mx-auto mb-4">
           Technology notes and life essays — a personal space for writing and thinking.
         </p>
+        <VisitCounter />
       </section>
 
       {/* Category filter */}
