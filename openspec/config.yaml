@@ -1,0 +1,12 @@
+schema: spec-driven
+
+context: |
+  Tech stack: React 18, Vite 6, TypeScript 5.6, Tailwind CSS 3, React Router v7
+  Content: Markdown files in content/posts/, processed at build time via unified/remark/rehype
+  Hosting: GitHub Pages (project site), base path /myblog/
+  Repository: https://github.com/jinhu98216/myblog.git
+  Search: minisearch for deep search, quick search on title+tags
+  Design: Warm neutral palette with amber/terracotta accent (#C2762E), dual personality (tech/life)
+  All colors via CSS custom properties + Tailwind semantic classes, no raw color classes
+  Build: npm run build:content (tsx) → vite build
+  Deploy: GitHub Actions on push to main

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jinhu98216.github.io/myblog/sitemap.xml

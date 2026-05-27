@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyBlog</title>
+    <script>
+      if (localStorage.theme === 'dark' || (!localStorage.theme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.classList.add('dark')
+      }
+    </script>
+    <script type="module">
+      // SPA fallback: redirect all routes to index.html
+      // GitHub Pages serves this 404.html for unmatched URLs
+      // We store the path and redirect to the SPA
+      sessionStorage.redirect = location.pathname + location.search + location.hash
+      location.replace('/myblog/')
+    </script>
+  </head>
+  <body>
+    <p>Redirecting...</p>
+  </body>
+</html>
